@@ -25,7 +25,8 @@ public class StudentService {
         //학번이 중복되면 Exception 발생
         if(studentRepository.existsByStudentNumber(request.getStudentNumber())){
             //throw new BusinessException("이미 존재하는 학번입니다.", HttpStatus.CONFLICT);
-            throw new BusinessException(ErrorCode.STUDENT_NUMBER_DUPLICATE,request.getStudentNumber());        }
+            throw new BusinessException(ErrorCode.STUDENT_NUMBER_DUPLICATE,request.getStudentNumber());
+        }
         //Request DTO => Entity로 변환
         Student student = Student.builder()
                 .name(request.getName())
@@ -34,6 +35,14 @@ public class StudentService {
         Student savedStudent = studentRepository.save(student);
         //Entity => Response DTO 변환
         return StudentDTO.Response.fromEntity(savedStudent);
+    }
+
+    //Id로 1명의 학생조회
+    public StudentDTO.Response getStudentById(Long id) {
+        Student student = studentRepository.findById(id)
+                .orElseThrow(() -> new BusinessException(ErrorCode.RESOURCE_NOT_FOUND,
+                        "Student", "id", id));
+        return StudentDTO.Response.fromEntity(student);
     }
 
     //StudentNumber(학번)으로 1명의 학생조회
@@ -86,8 +95,12 @@ public class StudentService {
         // Setter Method를 호출하면 Dirty Checking을 해서 Update SQL이 실행됨        student.setName(request.getName());
         student.setStudentNumber(request.getStudentNumber());
 
+        // Save and return updated student
+//        Student updatedStudent = studentRepository.save(student);
+//        return StudentDTO.Response.fromEntity(updatedStudent);
         return StudentDTO.Response.fromEntity(student);
     }
+
     @Transactional
     public void deleteStudent(Long id) {
         if (!studentRepository.existsById(id)) {
@@ -96,8 +109,6 @@ public class StudentService {
         }
         studentRepository.deleteById(id);
     }
-
-
 
 
 }

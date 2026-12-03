@@ -6166,3 +6166,299 @@ Caused by: java.lang.ClassNotFoundException: com.inspirecamp7.myspringbootprojec
 2026-12-02T14:18:06.100+09:00  INFO 43168 --- [MySpringBootProject4] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
 2026-12-02T14:18:06.100+09:00  INFO 43168 --- [MySpringBootProject4] [SpringApplicationShutdownHook] c.z.h.HikariDataSource                   : HikariPool-10 - Shutdown initiated...
 2026-12-02T14:18:06.103+09:00  INFO 43168 --- [MySpringBootProject4] [SpringApplicationShutdownHook] c.z.h.HikariDataSource                   : HikariPool-10 - Shutdown completed.
+2026-12-02T16:54:31.161+09:00  INFO 37820 --- [MySpringBootProject4] [restartedMain] c.i.m.MySpringBootProject4Application    : Starting MySpringBootProject4Application using Java 17.0.2 with PID 37820 (C:\inspirecamp7\spring_boot\MySpringBootProject4\target\classes started by 82104 in C:\inspirecamp7\spring_boot\MySpringBootProject4)
+2026-12-02T16:54:31.252+09:00  INFO 37820 --- [MySpringBootProject4] [restartedMain] c.i.m.MySpringBootProject4Application    : The following 1 profile is active: "prod"
+2026-12-02T16:54:31.923+09:00  INFO 37820 --- [MySpringBootProject4] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-02T16:54:31.925+09:00  INFO 37820 --- [MySpringBootProject4] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-02T16:54:44.927+09:00  INFO 37820 --- [MySpringBootProject4] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-02T16:54:45.577+09:00  INFO 37820 --- [MySpringBootProject4] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 536 ms. Found 3 JPA repository interfaces.
+2026-12-02T16:54:58.841+09:00  INFO 37820 --- [MySpringBootProject4] [restartedMain] o.s.b.t.TomcatWebServer                  : Tomcat initialized with port 8080 (http)
+2026-12-02T16:54:59.086+09:00  INFO 37820 --- [MySpringBootProject4] [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2026-12-02T16:54:59.112+09:00  INFO 37820 --- [MySpringBootProject4] [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-02T16:54:59.846+09:00  INFO 37820 --- [MySpringBootProject4] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 27906 ms
+2026-12-02T16:54:59.904+09:00 ERROR 37820 --- [MySpringBootProject4] [restartedMain] t.s.DeferredServletContainerInitializers : Error starting Tomcat context. Exception: org.springframework.beans.factory.BeanCreationException. Message: Error creating bean with name 'corsConfig': Injection of autowired dependencies failed
+2026-12-02T16:55:00.123+09:00  INFO 37820 --- [MySpringBootProject4] [restartedMain] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2026-12-02T16:55:00.250+09:00  WARN 37820 --- [MySpringBootProject4] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server
+2026-12-02T16:55:00.383+09:00  INFO 37820 --- [MySpringBootProject4] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-12-02T16:55:00.560+09:00 ERROR 37820 --- [MySpringBootProject4] [restartedMain] o.s.b.SpringApplication                  : Application run failed
+
+org.springframework.context.ApplicationContextException: Unable to start web server
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.onRefresh(ServletWebServerApplicationContext.java:155) ~[spring-boot-web-server-4.0.10.jar:4.0.10]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:615) ~[spring-context-7.0.10.jar:7.0.10]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:131) ~[spring-boot-web-server-4.0.10.jar:4.0.10]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:742) [spring-boot-4.0.10.jar:4.0.10]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:431) [spring-boot-4.0.10.jar:4.0.10]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:309) [spring-boot-4.0.10.jar:4.0.10]
+	at com.inspirecamp7.myspringbootproject4.MySpringBootProject4Application.main(MySpringBootProject4Application.java:18) [classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:40) [spring-boot-devtools-4.0.10.jar:4.0.10]
+Caused by: org.springframework.boot.web.server.WebServerException: Unable to start embedded Tomcat
+	at org.springframework.boot.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:138) ~[spring-boot-tomcat-4.0.10.jar:4.0.10]
+	at org.springframework.boot.tomcat.TomcatWebServer.<init>(TomcatWebServer.java:98) ~[spring-boot-tomcat-4.0.10.jar:4.0.10]
+	at org.springframework.boot.tomcat.servlet.TomcatServletWebServerFactory.getTomcatWebServer(TomcatServletWebServerFactory.java:396) ~[spring-boot-tomcat-4.0.10.jar:4.0.10]
+	at org.springframework.boot.tomcat.servlet.TomcatServletWebServerFactory.getWebServer(TomcatServletWebServerFactory.java:154) ~[spring-boot-tomcat-4.0.10.jar:4.0.10]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.createWebServer(ServletWebServerApplicationContext.java:178) ~[spring-boot-web-server-4.0.10.jar:4.0.10]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.onRefresh(ServletWebServerApplicationContext.java:152) ~[spring-boot-web-server-4.0.10.jar:4.0.10]
+	... 11 more
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'corsConfig': Injection of autowired dependencies failed
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:499) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1442) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:600) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:196) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:413) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1358) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1190) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:563) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:201) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.getOrderedBeansOfType(ServletContextInitializerBeans.java:219) ~[spring-boot-4.0.10.jar:4.0.10]
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.getOrderedBeansOfType(ServletContextInitializerBeans.java:210) ~[spring-boot-4.0.10.jar:4.0.10]
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.addServletContextInitializerBeans(ServletContextInitializerBeans.java:95) ~[spring-boot-4.0.10.jar:4.0.10]
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.<init>(ServletContextInitializerBeans.java:84) ~[spring-boot-4.0.10.jar:4.0.10]
+	at org.springframework.boot.web.context.servlet.WebApplicationContextInitializer.initialize(WebApplicationContextInitializer.java:41) ~[spring-boot-4.0.10.jar:4.0.10]
+	at org.springframework.boot.tomcat.servlet.DeferredServletContainerInitializers.onStartup(DeferredServletContainerInitializers.java:43) ~[spring-boot-tomcat-4.0.10.jar:4.0.10]
+	at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4636) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:170) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1204) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1200) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[?:?]
+	at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:92) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145) ~[?:?]
+	at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:732) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardHost.startInternal(StandardHost.java:807) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:170) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1204) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1200) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[?:?]
+	at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:92) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145) ~[?:?]
+	at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:732) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardEngine.startInternal(StandardEngine.java:201) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:170) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardService.startInternal(StandardService.java:433) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:170) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardServer.startInternal(StandardServer.java:871) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:170) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.startup.Tomcat.start(Tomcat.java:452) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.boot.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:119) ~[spring-boot-tomcat-4.0.10.jar:4.0.10]
+	... 16 more
+Caused by: org.springframework.util.PlaceholderResolutionException: Could not resolve placeholder 'app.cors.allowed-origins' in value "${app.cors.allowed-origins}"
+	at org.springframework.util.PlaceholderResolutionException.withValue(PlaceholderResolutionException.java:81) ~[spring-core-7.0.10.jar:7.0.10]
+	at org.springframework.util.PlaceholderParser$ParsedValue.resolve(PlaceholderParser.java:296) ~[spring-core-7.0.10.jar:7.0.10]
+	at org.springframework.util.PlaceholderParser.replacePlaceholders(PlaceholderParser.java:129) ~[spring-core-7.0.10.jar:7.0.10]
+	at org.springframework.util.PropertyPlaceholderHelper.replacePlaceholders(PropertyPlaceholderHelper.java:96) ~[spring-core-7.0.10.jar:7.0.10]
+	at org.springframework.core.env.AbstractPropertyResolver.doResolvePlaceholders(AbstractPropertyResolver.java:286) ~[spring-core-7.0.10.jar:7.0.10]
+	at org.springframework.core.env.AbstractPropertyResolver.resolveRequiredPlaceholders(AbstractPropertyResolver.java:257) ~[spring-core-7.0.10.jar:7.0.10]
+	at org.springframework.context.support.PropertySourcesPlaceholderConfigurer.lambda$processProperties$0(PropertySourcesPlaceholderConfigurer.java:184) ~[spring-context-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.resolveEmbeddedValue(AbstractBeanFactory.java:959) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1679) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1658) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:764) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.inject(AutowiredAnnotationBeanPostProcessor.java:748) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.annotation.InjectionMetadata.inject(InjectionMetadata.java:146) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:493) ~[spring-beans-7.0.10.jar:7.0.10]
+	... 62 more
+
+2026-12-02T17:11:11.458+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.MySpringBootProject4Application    : Starting MySpringBootProject4Application using Java 17.0.2 with PID 44952 (C:\inspirecamp7\spring_boot\MySpringBootProject4\target\classes started by 82104 in C:\inspirecamp7\spring_boot\MySpringBootProject4)
+2026-12-02T17:11:11.586+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.MySpringBootProject4Application    : The following 1 profile is active: "prod"
+2026-12-02T17:11:12.267+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-02T17:11:12.270+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-02T17:11:23.012+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-02T17:11:23.538+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 421 ms. Found 3 JPA repository interfaces.
+2026-12-02T17:11:35.178+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.s.b.t.TomcatWebServer                  : Tomcat initialized with port 8080 (http)
+2026-12-02T17:11:35.331+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2026-12-02T17:11:35.336+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-02T17:11:36.017+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 23733 ms
+2026-12-02T17:11:40.535+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.h.o.jpa                                : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-02T17:11:40.968+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.h.o.core                               : HHH000001: Hibernate ORM core version 7.2.25.Final
+2026-12-02T17:11:45.276+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-02T17:11:45.949+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Starting...
+2026-12-02T17:11:46.849+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.z.h.p.HikariPool                       : HikariPool-1 - Added connection org.mariadb.jdbc.Connection@361563f
+2026-12-02T17:11:46.859+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Start completed.
+2026-12-02T17:11:47.071+09:00  WARN 44952 --- [MySpringBootProject4] [restartedMain] o.h.o.deprecation                        : HHH90000025: MariaDBDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-02T17:11:47.480+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.h.o.c.pooling                          : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mariadb://127.0.0.1/boot_db?user=boot&password=***]
+	Database driver: MariaDB Connector/J
+	Database dialect: MariaDBDialect
+	Database version: 10.11.18
+	Default catalog/schema: boot_db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-02T17:11:54.644+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.h.o.core                               : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-02T17:11:55.125+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-02T17:11:56.582+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.s.d.j.r.q.QueryEnhancerFactories       : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-02T17:12:00.074+09:00  WARN 44952 --- [MySpringBootProject4] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-02T17:12:00.563+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-12-02T17:12:08.907+09:00  WARN 44952 --- [MySpringBootProject4] [restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 732234fa-61c4-4f50-a2f7-6a0d02992bec
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-12-02T17:12:10.587+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-12-02T17:12:13.542+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.s.b.a.e.w.EndpointLinksResolver        : Exposing 13 endpoints beneath base path '/actuator'
+2026-12-02T17:12:14.031+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:mariadb://127.0.0.1/boot_db?user=boot&password=***'
+2026-12-02T17:12:16.877+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.s.b.t.TomcatWebServer                  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-02T17:12:16.932+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.MySpringBootProject4Application    : Started MySpringBootProject4Application in 71.307 seconds (process running for 76.817)
+2026-12-02T17:12:17.473+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DataInitRunner                   : Starting data initialization...
+2026-12-02T17:12:17.474+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DataInitRunner                   : Creating students...
+2026-12-02T17:12:18.230+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DataInitRunner                   : Created 8 students
+2026-12-02T17:12:18.231+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DataInitRunner                   : Data initialization completed successfully
+2026-12-02T17:12:18.304+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DBRunner                         : DataSource 구현 클래스 이름 = com.zaxxer.hikari.HikariDataSource
+2026-12-02T17:12:18.308+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DBRunner                         : DB Product Name = MariaDB
+2026-12-02T17:12:18.313+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DBRunner                         : DB URL = jdbc:mariadb://127.0.0.1/boot_db?user=boot&password=***
+2026-12-02T17:12:18.314+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DBRunner                         : DB Username = boot
+2026-12-02T17:12:18.315+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DBRunner                         : DB Driver = MariaDB Connector/J
+2026-12-02T17:12:18.328+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.MyRunner                         : MyBootProperties getName() = PROD Spring Boot
+2026-12-02T17:12:18.329+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.MyRunner                         : MyBootProperties getAge() = 61
+2026-12-02T17:12:18.330+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.MyRunner                         : server.port Program argument 확인 false
+2026-12-02T17:12:18.335+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.MyRunner                         : myboot.name Program argument 확인 false
+2026-12-02T17:12:18.549+09:00  INFO 44952 --- [MySpringBootProject4] [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-02T17:12:18.567+09:00  INFO 44952 --- [MySpringBootProject4] [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2026-12-02T17:12:18.590+09:00  INFO 44952 --- [MySpringBootProject4] [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Completed initialization in 13 ms
+2026-12-02T17:12:19.591+09:00  WARN 44952 --- [MySpringBootProject4] [http-nio-8080-exec-1] o.a.c.u.SessionIdGeneratorBase           : Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [160] milliseconds.
+2026-12-02T21:34:14.326+09:00  WARN 44952 --- [MySpringBootProject4] [HikariPool-1:housekeeper] c.z.h.p.HikariPool                       : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2h32m25s575ms771µs100ns).
+2026-12-03T00:21:24.885+09:00  WARN 44952 --- [MySpringBootProject4] [HikariPool-1:housekeeper] c.z.h.p.HikariPool                       : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2h41m10s478ms700µs600ns).
+2026-12-03T00:25:31.236+09:00  INFO 44952 --- [MySpringBootProject4] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-12-03T00:25:31.248+09:00  INFO 44952 --- [MySpringBootProject4] [Thread-1] o.s.b.t.GracefulShutdown                 : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-03T00:25:31.879+09:00  INFO 44952 --- [MySpringBootProject4] [tomcat-shutdown] o.s.b.t.GracefulShutdown                 : Graceful shutdown complete
+2026-12-03T00:25:31.890+09:00  INFO 44952 --- [MySpringBootProject4] [Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03T00:25:31.894+09:00  INFO 44952 --- [MySpringBootProject4] [Thread-1] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown initiated...
+2026-12-03T00:25:31.899+09:00  INFO 44952 --- [MySpringBootProject4] [Thread-1] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown completed.
+2026-12-03T00:25:32.066+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.MySpringBootProject4Application    : Starting MySpringBootProject4Application using Java 17.0.2 with PID 44952 (C:\inspirecamp7\spring_boot\MySpringBootProject4\target\classes started by 82104 in C:\inspirecamp7\spring_boot\MySpringBootProject4)
+2026-12-03T00:25:32.067+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.MySpringBootProject4Application    : The following 1 profile is active: "prod"
+2026-12-03T00:25:32.731+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-03T00:25:32.772+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 38 ms. Found 3 JPA repository interfaces.
+2026-12-03T00:25:33.139+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.s.b.t.TomcatWebServer                  : Tomcat initialized with port 8080 (http)
+2026-12-03T00:25:33.141+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2026-12-03T00:25:33.142+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-03T00:25:33.220+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1147 ms
+2026-12-03T00:25:33.350+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.h.o.jpa                                : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-03T00:25:33.417+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-03T00:25:33.422+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.z.h.HikariDataSource                   : HikariPool-2 - Starting...
+2026-12-03T00:25:33.428+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.z.h.p.HikariPool                       : HikariPool-2 - Added connection org.mariadb.jdbc.Connection@1b635f87
+2026-12-03T00:25:33.429+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.z.h.HikariDataSource                   : HikariPool-2 - Start completed.
+2026-12-03T00:25:33.431+09:00  WARN 44952 --- [MySpringBootProject4] [restartedMain] o.h.o.deprecation                        : HHH90000025: MariaDBDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-03T00:25:33.433+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.h.o.c.pooling                          : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mariadb://127.0.0.1/boot_db?user=boot&password=***]
+	Database driver: MariaDB Connector/J
+	Database dialect: MariaDBDialect
+	Database version: 10.11.18
+	Default catalog/schema: boot_db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-03T00:25:33.544+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.h.o.core                               : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-03T00:25:33.594+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03T00:25:33.718+09:00  WARN 44952 --- [MySpringBootProject4] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-03T00:25:33.726+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-12-03T00:25:33.939+09:00  WARN 44952 --- [MySpringBootProject4] [restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: ab44428c-ab8e-4b63-972a-fc8df1a0ac7e
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-12-03T00:25:33.953+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-12-03T00:25:34.007+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.s.b.a.e.w.EndpointLinksResolver        : Exposing 13 endpoints beneath base path '/actuator'
+2026-12-03T00:25:34.032+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:mariadb://127.0.0.1/boot_db?user=boot&password=***'
+2026-12-03T00:25:34.061+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.s.b.t.TomcatWebServer                  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-03T00:25:34.064+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.MySpringBootProject4Application    : Started MySpringBootProject4Application in 2.093 seconds (process running for 26074.0)
+2026-12-03T00:25:34.066+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DataInitRunner                   : Starting data initialization...
+2026-12-03T00:25:34.066+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DataInitRunner                   : Creating students...
+2026-12-03T00:25:34.074+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DataInitRunner                   : Created 8 students
+2026-12-03T00:25:34.075+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DataInitRunner                   : Data initialization completed successfully
+2026-12-03T00:25:34.076+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DBRunner                         : DataSource 구현 클래스 이름 = com.zaxxer.hikari.HikariDataSource
+2026-12-03T00:25:34.076+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DBRunner                         : DB Product Name = MariaDB
+2026-12-03T00:25:34.078+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DBRunner                         : DB URL = jdbc:mariadb://127.0.0.1/boot_db?user=boot&password=***
+2026-12-03T00:25:34.078+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DBRunner                         : DB Username = boot
+2026-12-03T00:25:34.079+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DBRunner                         : DB Driver = MariaDB Connector/J
+2026-12-03T00:25:34.080+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.MyRunner                         : MyBootProperties getName() = PROD Spring Boot
+2026-12-03T00:25:34.080+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.MyRunner                         : MyBootProperties getAge() = 89
+2026-12-03T00:25:34.080+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.MyRunner                         : server.port Program argument 확인 false
+2026-12-03T00:25:34.081+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.MyRunner                         : myboot.name Program argument 확인 false
+2026-12-03T00:25:34.083+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-12-03T00:25:56.935+09:00  INFO 44952 --- [MySpringBootProject4] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-12-03T00:25:56.936+09:00  INFO 44952 --- [MySpringBootProject4] [Thread-5] o.s.b.t.GracefulShutdown                 : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-03T00:25:57.094+09:00  INFO 44952 --- [MySpringBootProject4] [tomcat-shutdown] o.s.b.t.GracefulShutdown                 : Graceful shutdown complete
+2026-12-03T00:25:57.098+09:00  INFO 44952 --- [MySpringBootProject4] [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03T00:25:57.098+09:00  INFO 44952 --- [MySpringBootProject4] [Thread-5] c.z.h.HikariDataSource                   : HikariPool-2 - Shutdown initiated...
+2026-12-03T00:25:57.101+09:00  INFO 44952 --- [MySpringBootProject4] [Thread-5] c.z.h.HikariDataSource                   : HikariPool-2 - Shutdown completed.
+2026-12-03T00:25:57.187+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.MySpringBootProject4Application    : Starting MySpringBootProject4Application using Java 17.0.2 with PID 44952 (C:\inspirecamp7\spring_boot\MySpringBootProject4\target\classes started by 82104 in C:\inspirecamp7\spring_boot\MySpringBootProject4)
+2026-12-03T00:25:57.188+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.MySpringBootProject4Application    : The following 1 profile is active: "prod"
+2026-12-03T00:25:57.419+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-03T00:25:57.446+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 25 ms. Found 3 JPA repository interfaces.
+2026-12-03T00:25:57.615+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.s.b.t.TomcatWebServer                  : Tomcat initialized with port 8080 (http)
+2026-12-03T00:25:57.617+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2026-12-03T00:25:57.617+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-03T00:25:57.651+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 461 ms
+2026-12-03T00:25:57.708+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.h.o.jpa                                : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-03T00:25:57.737+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-03T00:25:57.738+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.z.h.HikariDataSource                   : HikariPool-3 - Starting...
+2026-12-03T00:25:57.743+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.z.h.p.HikariPool                       : HikariPool-3 - Added connection org.mariadb.jdbc.Connection@110b9a0b
+2026-12-03T00:25:57.743+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.z.h.HikariDataSource                   : HikariPool-3 - Start completed.
+2026-12-03T00:25:57.744+09:00  WARN 44952 --- [MySpringBootProject4] [restartedMain] o.h.o.deprecation                        : HHH90000025: MariaDBDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-03T00:25:57.746+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.h.o.c.pooling                          : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mariadb://127.0.0.1/boot_db?user=boot&password=***]
+	Database driver: MariaDB Connector/J
+	Database dialect: MariaDBDialect
+	Database version: 10.11.18
+	Default catalog/schema: boot_db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-03T00:25:57.819+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.h.o.core                               : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-03T00:25:57.855+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03T00:25:57.951+09:00  WARN 44952 --- [MySpringBootProject4] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-03T00:25:57.956+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-12-03T00:25:58.072+09:00  WARN 44952 --- [MySpringBootProject4] [restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 699f5452-bb4e-4cce-8756-a802ed69c57e
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-12-03T00:25:58.081+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-12-03T00:25:58.122+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.s.b.a.e.w.EndpointLinksResolver        : Exposing 13 endpoints beneath base path '/actuator'
+2026-12-03T00:25:58.137+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:mariadb://127.0.0.1/boot_db?user=boot&password=***'
+2026-12-03T00:25:58.155+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] o.s.b.t.TomcatWebServer                  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-03T00:25:58.158+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.MySpringBootProject4Application    : Started MySpringBootProject4Application in 1.018 seconds (process running for 26098.093)
+2026-12-03T00:25:58.159+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DataInitRunner                   : Starting data initialization...
+2026-12-03T00:25:58.159+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DataInitRunner                   : Creating students...
+2026-12-03T00:25:58.168+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DataInitRunner                   : Created 8 students
+2026-12-03T00:25:58.169+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DataInitRunner                   : Data initialization completed successfully
+2026-12-03T00:25:58.170+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DBRunner                         : DataSource 구현 클래스 이름 = com.zaxxer.hikari.HikariDataSource
+2026-12-03T00:25:58.171+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DBRunner                         : DB Product Name = MariaDB
+2026-12-03T00:25:58.172+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DBRunner                         : DB URL = jdbc:mariadb://127.0.0.1/boot_db?user=boot&password=***
+2026-12-03T00:25:58.173+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DBRunner                         : DB Username = boot
+2026-12-03T00:25:58.173+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.DBRunner                         : DB Driver = MariaDB Connector/J
+2026-12-03T00:25:58.174+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.MyRunner                         : MyBootProperties getName() = PROD Spring Boot
+2026-12-03T00:25:58.174+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.MyRunner                         : MyBootProperties getAge() = 59
+2026-12-03T00:25:58.174+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.MyRunner                         : server.port Program argument 확인 false
+2026-12-03T00:25:58.174+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] c.i.m.r.MyRunner                         : myboot.name Program argument 확인 false
+2026-12-03T00:25:58.176+09:00  INFO 44952 --- [MySpringBootProject4] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-12-03T00:53:37.212+09:00  INFO 44952 --- [MySpringBootProject4] [SpringApplicationShutdownHook] o.s.b.t.GracefulShutdown                 : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-03T00:53:37.505+09:00  INFO 44952 --- [MySpringBootProject4] [tomcat-shutdown] o.s.b.t.GracefulShutdown                 : Graceful shutdown complete
+2026-12-03T00:53:37.510+09:00  INFO 44952 --- [MySpringBootProject4] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03T00:53:37.511+09:00  INFO 44952 --- [MySpringBootProject4] [SpringApplicationShutdownHook] c.z.h.HikariDataSource                   : HikariPool-3 - Shutdown initiated...
+2026-12-03T00:53:37.516+09:00  INFO 44952 --- [MySpringBootProject4] [SpringApplicationShutdownHook] c.z.h.HikariDataSource                   : HikariPool-3 - Shutdown completed.
