@@ -1,5 +1,5 @@
 package com.inspirecamp7.myspringbootproject4.entity;
-
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -22,4 +22,10 @@ public class Student {
 
     @Column(unique = true, nullable = false)
     private String studentNumber;
+
+    @OneToOne(fetch = FetchType.LAZY,
+            mappedBy = "student",
+            cascade = CascadeType.ALL)
+    private StudentDetail studentDetail;
+
 }
