@@ -11220,3 +11220,55 @@ java.lang.IllegalStateException: ApplicationContext failure threshold (1) exceed
 2026-12-07T16:05:16.518+09:00  INFO 14064 --- [MySpringBootProject4] [SpringApplicationShutdownHook] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown initiated...
 2026-12-07T16:05:16.580+09:00  INFO 14064 --- [MySpringBootProject4] [SpringApplicationShutdownHook] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown completed.
 2026-12-07T16:05:16.582+09:00  INFO 14064 --- [MySpringBootProject4] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-08T13:31:26.698+09:00  INFO 40292 --- [MySpringBootProject4] [main] i.m.r.DepartmentRepositoryTest$Summaries : Starting DepartmentRepositoryTest.Summaries using Java 17.0.2 with PID 40292 (started by 82104 in C:\inspirecamp7\spring_boot\MySpringBootProject4)
+2026-12-08T13:31:26.718+09:00  INFO 40292 --- [MySpringBootProject4] [main] i.m.r.DepartmentRepositoryTest$Summaries : The following 1 profile is active: "test"
+2026-12-08T13:31:29.688+09:00  INFO 40292 --- [MySpringBootProject4] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-08T13:31:29.964+09:00  INFO 40292 --- [MySpringBootProject4] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 250 ms. Found 5 JPA repository interfaces.
+2026-12-08T13:31:30.278+09:00  INFO 40292 --- [MySpringBootProject4] [main] beddedDataSourceBeanFactoryPostProcessor : Replacing 'dataSource' DataSource bean with embedded version
+2026-12-08T13:31:31.344+09:00  INFO 40292 --- [MySpringBootProject4] [main] o.s.j.d.e.EmbeddedDatabaseFactory        : Starting embedded database: url='jdbc:h2:mem:c6590c76-d9d6-4ca3-a2a8-e3a301eaf1fc;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2026-12-08T13:31:32.156+09:00  INFO 40292 --- [MySpringBootProject4] [main] o.h.o.jpa                                : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-08T13:31:32.434+09:00  INFO 40292 --- [MySpringBootProject4] [main] o.h.o.core                               : HHH000001: Hibernate ORM core version 7.2.25.Final
+2026-12-08T13:31:34.312+09:00  INFO 40292 --- [MySpringBootProject4] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-08T13:31:34.630+09:00  INFO 40292 --- [MySpringBootProject4] [main] o.h.o.c.pooling                          : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:c6590c76-d9d6-4ca3-a2a8-e3a301eaf1fc]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: C6590C76-D9D6-4CA3-A2A8-E3A301EAF1FC/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-08T13:31:36.834+09:00  INFO 40292 --- [MySpringBootProject4] [main] o.h.o.core                               : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-08T13:31:36.987+09:00  INFO 40292 --- [MySpringBootProject4] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-08T13:31:37.383+09:00  INFO 40292 --- [MySpringBootProject4] [main] o.s.d.j.r.q.QueryEnhancerFactories       : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-08T13:31:43.484+09:00  INFO 40292 --- [MySpringBootProject4] [main] i.m.r.DepartmentRepositoryTest$Summaries : Started DepartmentRepositoryTest.Summaries in 18.537 seconds (process running for 26.627)
+2026-12-08T13:31:46.790+09:00  INFO 40292 --- [MySpringBootProject4] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-08T14:23:49.174+09:00  INFO 39812 --- [MySpringBootProject4] [main] epartmentRepositoryTest$CollectionPaging : Starting DepartmentRepositoryTest.CollectionPaging using Java 17.0.2 with PID 39812 (started by 82104 in C:\inspirecamp7\spring_boot\MySpringBootProject4)
+2026-12-08T14:23:49.209+09:00  INFO 39812 --- [MySpringBootProject4] [main] epartmentRepositoryTest$CollectionPaging : The following 1 profile is active: "test"
+2026-12-08T14:23:52.081+09:00  INFO 39812 --- [MySpringBootProject4] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-08T14:23:52.389+09:00  INFO 39812 --- [MySpringBootProject4] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 268 ms. Found 5 JPA repository interfaces.
+2026-12-08T14:23:52.712+09:00  INFO 39812 --- [MySpringBootProject4] [main] beddedDataSourceBeanFactoryPostProcessor : Replacing 'dataSource' DataSource bean with embedded version
+2026-12-08T14:23:54.077+09:00  INFO 39812 --- [MySpringBootProject4] [main] o.s.j.d.e.EmbeddedDatabaseFactory        : Starting embedded database: url='jdbc:h2:mem:5f08597f-3d73-4ac8-89c1-c4b4f18b165d;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2026-12-08T14:23:55.254+09:00  INFO 39812 --- [MySpringBootProject4] [main] o.h.o.jpa                                : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-08T14:23:55.653+09:00  INFO 39812 --- [MySpringBootProject4] [main] o.h.o.core                               : HHH000001: Hibernate ORM core version 7.2.25.Final
+2026-12-08T14:23:57.568+09:00  INFO 39812 --- [MySpringBootProject4] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-08T14:23:57.872+09:00  INFO 39812 --- [MySpringBootProject4] [main] o.h.o.c.pooling                          : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:5f08597f-3d73-4ac8-89c1-c4b4f18b165d]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: 5F08597F-3D73-4AC8-89C1-C4B4F18B165D/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-08T14:24:01.063+09:00  INFO 39812 --- [MySpringBootProject4] [main] o.h.o.core                               : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-08T14:24:01.193+09:00  INFO 39812 --- [MySpringBootProject4] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-08T14:24:01.435+09:00  INFO 39812 --- [MySpringBootProject4] [main] o.s.d.j.r.q.QueryEnhancerFactories       : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-08T14:24:06.869+09:00  INFO 39812 --- [MySpringBootProject4] [main] epartmentRepositoryTest$CollectionPaging : Started DepartmentRepositoryTest.CollectionPaging in 19.851 seconds (process running for 26.824)
+2026-12-08T14:24:09.239+09:00  INFO 39812 --- [MySpringBootProject4] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
