@@ -2,8 +2,10 @@ package com.inspirecamp7.myspringbootproject4.controller.dto;
 
 import com.inspirecamp7.myspringbootproject4.entity.Student;
 import jakarta.validation.Valid;
-import jakarta.validation.constraints.*;
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.Size;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
@@ -38,7 +40,6 @@ public class StudentDTO {
     @AllArgsConstructor
     @Builder
     public static class StudentDetailDTO {
-
         //엔티티에서 null 을 허용하는 선택 입력 항목이므로 필수 검증을 하지 않는다
         @Size(max = 200, message = "Address cannot exceed 200 characters")
         private String address;
@@ -49,7 +50,6 @@ public class StudentDTO {
         private String phoneNumber;
 
         //엔티티에서 NOT NULL, UNIQUE 이므로 필수이며 형식도 검증한다
-
         @Email(message = "Email format is invalid")
         @Size(max = 100, message = "Email cannot exceed 100 characters")
         private String email;

@@ -46,7 +46,7 @@ public class DepartmentDTO {
                     .code(department.getCode())
                     .studentCount((long) department.getStudents().size())
                     .students(department.getStudents().stream()
-                            //.map(student -> StudentDTO.SimpleResponse.fromEntity(student))
+                                    //.map(student -> StudentDTO.SimpleResponse.fromEntity(student))
                             .map(StudentDTO.SimpleResponse::fromEntity)
                             .toList())
                     .build();
@@ -58,7 +58,6 @@ public class DepartmentDTO {
     @NoArgsConstructor
     @AllArgsConstructor
     @Builder
-
     public static class SimpleResponse {
         private Long id;
         private String name;

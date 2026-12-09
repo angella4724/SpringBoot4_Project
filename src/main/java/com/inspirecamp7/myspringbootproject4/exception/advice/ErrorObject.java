@@ -5,6 +5,7 @@ import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.util.Locale;
 
+//Response Error 정보를 JSON 형태로 전달하기 위한 객체  
 @Data
 public class ErrorObject {
     private Integer statusCode;
@@ -14,7 +15,7 @@ public class ErrorObject {
     public String getTimestamp() {
         LocalDateTime ldt = LocalDateTime.now();
         return DateTimeFormatter.ofPattern(
-                "yyyy-MM-dd HH:mm:ss E a",
+                "yyyy-MM-dd HH:mm:ss E a", 
                 Locale.KOREA).format(ldt);
     }
 }
